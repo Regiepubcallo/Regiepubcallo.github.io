@@ -14,7 +14,7 @@ lang: fr-FR
 | `depot.html` | Espace de dépôt : bon de commande signé, encart, logo, puis message « Merci de votre envoi » |
 | `css/`, `js/`, `assets/` | Mise en forme, comportement, images et police Montserrat (hébergée sur le site) |
 | `js/config.js` | **Le seul fichier à modifier** : adresse du script Google et code de sécurité |
-| `docs/` | Plaquette V2.6, CGV V2.3, annexes 2 à 4, Actualycée 2026, 6 bons de commande (PDF et .docx), mindmap |
+| `docs/` | Plaquette V2.7, CGV V2.3, annexes 2 à 4, Actualycée 2026, 6 bons de commande (PDF et .docx), mindmap |
 | `apps-script/Code.gs` | Le code à coller dans Google Sheet (suivi des KPI, dépôt dans Drive, alertes e-mail) |
 | `email/brevo-gabarit.html` | Le gabarit de l'emailing à coller dans Brevo |
 
@@ -105,37 +105,38 @@ Les fichiers déposés arrivent dans le dossier Drive **Régie Callo 2027 - Dép
 
 | Fichier | Contenu |
 |---|---|
-| `Plaquette_Regie_Publicitaire_Callo_2027_V2.6.pdf` | Plaquette unique. Prix 320 / 400 / 650 €, packs 400 / 480 / 700 €, réservation jusqu'au 01/12/2026 |
+| `Plaquette_Regie_Publicitaire_Callo_2027_V2.7.pdf` | Plaquette unique. Prix 320 / 400 / 650 €, packs 400 / 480 / 700 €, réservation jusqu'au 12/12/2026, parution début janvier 2027 |
 | `CGV_Regie_Publicitaire_Callo_2027_V2.3.pdf` | CGV unique, **inchangée** (V2.3 du 02/11/2026) |
 | `bons-de-commande/BC_Callo_2027_*.pdf et .docx` | 6 variantes pré-remplies : Encart 1/6, 1/4, 1/2 et Pack Partenaire 1/6, 1/4, 1/2. Chaque bon reprend le format, le prix net, la remise volume, le paiement, les conditions d'annulation, la date limite de réservation et le BAT sous 3 jours ouvrés |
 | `Annexes_CGV_2_a_4_Callo_2027_V2.3.pdf` | Fiche technique, formulaire de rétractation, grille tarifaire (320 € et packs mis à jour) |
 | `Actualycee_2026.pdf` | Numéro 2026 à feuilleter |
 
-Pour changer un document, remplacez le fichier **sous le même nom** dans `docs/` : les liens du site n'ont pas à être modifiés.
+Pour changer un document, créez un **nouveau nom versionné** dans `docs/` puis mettez à jour les liens concernés (`merci.html`, `tutoriel.html`, ce fichier) : un contenu qui change doit changer de version, sinon deux documents différents circulent sous le même numéro.
 
 # 8. Délai de réalisation
 
-Les durées ci-dessous sont des **estimations** de charge pour Damien, à partir de ce dossier livré le jeudi 12/11/2026. La date limite de réservation est le 01/12/2026 et la parution le 18/12/2026.
+Les durées ci-dessous sont des **estimations** de charge pour Damien, à partir de ce dossier livré le jeudi 12/11/2026. La date limite de réservation est le 12/12/2026 ; éléments le 17/12, BAT le 18/12, parution début janvier 2027.
 
 | Quand | Tâche | Charge estimée |
 |---|---|---|
 | Jeu 12/11 | Livrables prêts (site, script, gabarit, documents, mindmap) | fait |
-| Ven 13/11 | Relecture et validation : prix, CGV, date du 01/12, adresse du site, photo, titre de l'email. Validation de la direction de l'établissement (compatibilité des encarts avec le projet éducatif) | 1 à 2 h |
+| Ven 13/11 | Relecture et validation : prix, CGV, date du 12/12, adresse du site, photo, titre de l'email. Validation de la direction de l'établissement (compatibilité des encarts avec le projet éducatif) | 1 à 2 h |
 | Lun 16/11, matin | Compte GitHub et mise en ligne du site (étape 1) ; Google Sheet et script (étape 2) ; liaison (étape 3) | 1 h 30 |
 | Lun 16/11, après-midi | Gabarit dans Brevo (étape 4), e-mails de test, test de bout en bout du parcours | 2 h |
 | Mar 17/11 | Envoi test à 5 à 10 contacts, corrections éventuelles | 1 h |
 | **Mer 18/11** | **Envoi principal de l'emailing** | 30 min |
 | Lun 23/11 | Relance 1 (`c=relance1`) aux contacts n'ayant pas répondu | 30 min |
 | Ven 27/11 | Dernier e-mail (`c=dernier-mail`) avant la clôture | 30 min |
-| Mar 01/12 | Date limite de réservation | |
-| Mar 02 au ven 04/12 | Devis, réception des fichiers, envoi des BAT (3 jours ouvrés) | selon volume |
-| Ven 18/12 | Parution de l'Actualycée | |
+| Sam 12/12 | Date limite de réservation | |
+| Lun 14 au jeu 17/12 | Devis, réception des fichiers, envoi des BAT (3 jours ouvrés) | selon volume |
+| Ven 18/12 | Dernier retour des BAT signés | |
+| Début janvier 2027 | Parution de l'Actualycée | |
 
 **Charge totale estimée : 6 à 8 heures** réparties sur 5 jours ouvrés, avant l'envoi principal. Le chemin le plus court est de mettre le site en ligne dès le lundi 16/11 et d'envoyer le mercredi 18/11.
 
 # 9. Points à arbitrer avant l'envoi
 
-1. **Date de remise des éléments** : la plaquette indique « 15 jours ouvrés avant la parution », soit le 27/11/2026, avant la date limite de réservation du 01/12/2026. À corriger (par exemple remise des éléments dans les 5 jours ouvrés suivant la réservation, au plus tard le 11/12/2026).
+1. ~~Date de remise des éléments~~ — **résolu** : la plaquette V2.7 ne mentionne plus de « 15 jours ouvrés avant parution ». Elle fixe le calendrier : réservation 12/12/2026, éléments 17/12/2026, BAT 18/12/2026, parution début janvier 2027. Les annexes CGV portent les mêmes dates indicatives.
 2. **CGV** : le texte V2.3 ne mentionne pas la date limite de réservation. Elle figure dans la plaquette, sur le site et dans chaque bon de commande. Un article dédié dans une V2.4 la sécuriserait juridiquement.
 3. **Délai du BAT** : 3 jours ouvrés pour le BAT envoyé au partenaire (affiché sur le site et dans l'accusé de réception). L'article 11.3 des CGV prévoit déjà 3 jours ouvrés pour la validation par le partenaire ; la case à cocher du bon de commande active cette règle.
 4. **Pack 1/6** : 320 € + 100 € = 420 € hors pack, contre 400 € en pack (économie de 20 €). Pack 1/4 : 480 € (économie de 20 €). Pack 1/2 : 700 € (économie de 50 €).

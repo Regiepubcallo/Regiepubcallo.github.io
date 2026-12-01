@@ -18,7 +18,7 @@ Version des fichiers : script KPI **v2.0**, site **4 pages**, gabarit Brevo **v2
 | Configuration | `js/config.js` | URL du script Google + jeton |
 | Script de suivi | `apps-script/Code.gs` | 4 onglets, dépôts Drive, alertes |
 | Emailing | `email/brevo-gabarit.html` | 1 fichier à coller dans Brevo |
-| Documents | `docs/` | plaquette V2.6, CGV V2.3, annexes, 6 bons de commande, mindmap |
+| Documents | `docs/` | plaquette V2.7, CGV V2.3, annexes, 6 bons de commande, mindmap |
 | Images et police | `assets/` | 10 fichiers |
 | Ce document | `VERIFICATION_LIVRABLE.md` | relecture |
 | Process Google Sheet | `PROCESS_GOOGLE_SHEET_KPI.md` | installation pas à pas |
@@ -31,8 +31,8 @@ Version des fichiers : script KPI **v2.0**, site **4 pages**, gabarit Brevo **v2
 | Contrôle | Résultat |
 |---|---|
 | Prix identiques sur le site, dans l'email et dans le formulaire | **OK** — 320 / 400 / 480 / 650 / 700 € |
-| Dates cohérentes site ↔ email | **OK** — réservation 01/12/2026, parution 18/12/2026 |
-| Prix conformes à la plaquette V2.6 | **OK** (relevé dans le PDF) |
+| Dates cohérentes site ↔ email ↔ documents | **OK** — réservation 12/12/2026, éléments 17/12, BAT 18/12, parution début janvier 2027 |
+| Prix conformes à la plaquette V2.7 | **OK** (relevé dans le PDF) |
 | Images de l'email accessibles en HTTP | **4 / 4 en 200** |
 | Polices, CSS, JS, PDF, bons de commande sur le serveur | **200** sur les 16 ressources testées |
 | Rendu ordinateur (1440 px) et mobile (390 / 375 px) | **sans débordement** |
@@ -61,15 +61,15 @@ Version des fichiers : script KPI **v2.0**, site **4 pages**, gabarit Brevo **v2
 - [ ] Pack 1/6 : **400 €** · Pack 1/4 : **480 €** · Pack 1/2 : **700 €**
 - [ ] Formulation du pack : « encart + logo sur le kakemono 2027, à tarif préférentiel »
 - [ ] Paiement : « en 1, 2 ou 3 fois »
-- [ ] Date limite de réservation : **01/12/2026**
-- [ ] Parution : **18/12/2026**
-- [ ] **Contradiction à arbitrer** : la plaquette demande les éléments « 15 jours ouvrés avant parution » (= 27/11), soit **avant** la date limite de réservation. Proposition : « sous 5 jours ouvrés après réservation, au plus tard le 11/12/2026 »
+- [ ] Date limite de réservation : **12/12/2026** (un samedi)
+- [ ] Éléments : **17/12/2026** · BAT signé : **18/12/2026** · Parution : **début janvier 2027**
+- [x] ~~Contradiction des « 15 jours ouvrés »~~ — **résolue** : la plaquette V2.7 et les annexes portent le calendrier 12/12 → 17/12 → 18/12 → début janvier 2027
 - [ ] **CGV V2.3** : ne mentionnent pas la date limite de réservation — un article en V2.4 la sécuriserait
 
 ## 5. À vérifier — contenu éditorial
 
 - [ ] Titre de la page d'accueil : « Réservez votre place parmi les partenaires de Callo. »
-- [ ] Chiffres de preuve : **2 500 exemplaires**, **10 000 prises en main/an**, **70 km**, **200 entreprises depuis 2009**, **400 encarts** — tous issus de la plaquette V2.6, aucun chiffre inventé
+- [ ] Chiffres de preuve : **2 500 exemplaires**, **10 000 prises en main/an**, **70 km**, **200 entreprises depuis 2009**, **400 encarts** — tous issus de la plaquette V2.7, aucun chiffre inventé
 - [ ] Les 5 raisons de l'email (aucune formulation ne promet un résultat commercial)
 - [ ] Aucune mention d'IA, aucun nom de prestataire, dans aucun document
 - [ ] Orthographe, accents et majuscules (Marcel Callo, Actualycée, kakemono)
